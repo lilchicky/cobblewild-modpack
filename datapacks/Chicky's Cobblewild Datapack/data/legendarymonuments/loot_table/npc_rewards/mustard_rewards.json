@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "legendarymonuments:chests/dojo_towers/tower_reward"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "legendarymonuments:npc_rewards/generic/shihandai"
+        }
+      ]
+    }
+  ]
+}
