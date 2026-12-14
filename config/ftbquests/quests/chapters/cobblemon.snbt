@@ -979,7 +979,7 @@
 				weekly: 0b
 			}
 			icon: {
-				id: "minecraft:sculk"
+				id: "ethermist:rich_grass_block"
 			}
 			id: "277940630F256FB7"
 			rewards: [
@@ -995,11 +995,11 @@
 					type: "command"
 				}
 				{
-					advancement: "deeperdarker:main/enter_otherside"
+					advancement: "ethermist:enter_ethermist"
 					auto: "enabled"
 					criterion: ""
 					icon: {
-						id: "minecraft:sculk"
+						id: "ethermist:rich_grass_block"
 					}
 					id: "33EEC4E6D4707CC4"
 					team_reward: false
