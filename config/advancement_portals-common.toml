@@ -12,7 +12,7 @@
 #Examples:
 #  minecraft:the_nether | ALL | minecraft:story/mine_diamond, minecraft:story/enchant_item
 #  minecraft:the_end | ANY | minecraft:end/kill_dragon, mypack:quests/end_access
-dimensionRequirements = ["minecraft:the_nether=[minecraft:story/enter_the_nether]", "minecraft:the_end=[minecraft:story/enter_the_end]", "deeperdarker:otherside=[deeperdarker:main/enter_otherside]"]
+dimensionRequirements = ["minecraft:the_nether=[minecraft:story/enter_the_nether]", "minecraft:the_end=[minecraft:story/enter_the_end]", "ethermist:ethermist=[ethermist:enter_ethermist]"]
 
 [dimensionGating]
 	#Master switch for all dimension portal gating.
@@ -22,7 +22,7 @@ dimensionRequirements = ["minecraft:the_nether=[minecraft:story/enter_the_nether
 	#Allow players in Spectator mode to ignore dimension gates.
 	spectatorPlayersBypassGates = true
 	#Allow server operators at the configured permission level to ignore gates.
-	operatorsBypassGates = true
+	operatorsBypassGates = false
 	#Permission level required for the operator bypass. Vanilla operator levels are 1 through 4.
 	# Default: 2
 	# Range: 1 ~ 4
