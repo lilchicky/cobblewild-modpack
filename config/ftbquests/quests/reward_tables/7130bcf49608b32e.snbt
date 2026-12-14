@@ -1,7 +1,7 @@
 {
 	icon: {
 		components: {
-			"ftbquests:icon": "emi_loot:textures/gui/chest.png"
+			"ftbquests:icon": "cobblewild:textures/quests/ultra-rare-chest.png"
 		}
 		id: "ftbquests:custom_icon"
 	}
