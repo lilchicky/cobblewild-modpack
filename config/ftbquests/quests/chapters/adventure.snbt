@@ -831,7 +831,7 @@
 				type: "choice"
 			}]
 			tasks: [{
-				entity: "loot_n_explore:frost_monarch"
+				entity: "ethermist:forgemaster"
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
