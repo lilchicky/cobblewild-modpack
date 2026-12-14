@@ -1,3 +1,4 @@
+.connector
 accessories-neoforge-1.1.0-beta.54+1.21.1.jar
 accessories_compat_layer-neoforge-0.1.13+1.21.1.jar
 additional_rpg_jewelry-neoforge-2.4.0+1.21.1.jar
@@ -43,7 +44,7 @@ Chimes-v2.1.1-1.21.1-NeoForge.jar
 chipped-neoforge-1.21.1-4.0.2.jar
 chunksending-1.21-4.1.jar
 Chunky-NeoForge-1.4.23.jar
-cloth-config-15.0.140-neoforge.jar
+cloth-config-15.0.166-neoforge.jar
 Clumps-neoforge-1.21.1-19.0.0.1.jar
 CobbledLevels-neoforge-2.1.0.jar
 CobbleDollars-neoforge-2.0.0+Beta-6.1+1.21.1.jar
@@ -57,7 +58,7 @@ cobblemonraiddens-neoforge-0.14.6-1.21.1.jar
 cobblemon_quests-reloaded-[1.21.1]-neoforge-2.0.2+1.8.jar
 cobblenav-neoforge-2.4.4.jar
 cobbleworkers-neoforge-2.0.7-1.8.3.jar
-collective-1.21.1-8.96.jar
+collective-1.21.1-8.97.jar
 combat_roll-neoforge-2.0.6+1.21.1.jar
 comforts-neoforge-9.0.5+1.21.1.jar
 common-networking-neoforge-1.0.21-1.21.1.jar
@@ -137,6 +138,7 @@ JadeAddons-1.21.1-NeoForge-6.1.2.jar
 jamlib-neoforge-1.3.6+1.21.1.jar
 jearchaeology-1.21.1-1.2.0.jar
 jei-1.21.1-neoforge-19.76.1.484.jar
+jeioptimizer-1.21.1-1.2.3-19.76.jar
 jewelry-neoforge-2.5.1+1.21.1.jar
 jrftl-1.21-neoforge-1.8.0.jar
 justenoughbreeding-neoforge-1.21.1-3.3.1.jar
