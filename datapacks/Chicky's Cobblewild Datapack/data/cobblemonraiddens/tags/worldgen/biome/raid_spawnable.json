@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#ethermist:is_ethermist",
+    "#minecraft:is_end"
+  ]
+}
