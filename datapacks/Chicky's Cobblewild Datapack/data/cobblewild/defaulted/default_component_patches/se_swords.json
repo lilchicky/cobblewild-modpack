@@ -12,7 +12,7 @@
       "slot": "mainhand",
       "max_spell_count": 0,
       "spell_ids": [
-        "rpg_series:swift_strike"
+        "rpg_series:swift_strikes"
       ],
       "extra_tier_binding": 0
     }
