@@ -16,7 +16,6 @@ arsenal-neoforge-1.5.0+1.21.1.jar
 artifacts-neoforge-13.2.5.jar
 asymmetricbattles-neoforge-1.5.5-1.21.1.jar
 athena-neoforge-1.21.1-4.0.6.jar
-ATM x MSD [v5.0].jar
 badmobs-neoforge-1.21.1-21.1.1.jar
 badpackets-neo-0.8.2.jar
 baguettelib-1.21.1-NeoForge-2.0.7.jar
