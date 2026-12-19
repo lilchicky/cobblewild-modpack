@@ -3,7 +3,7 @@ accessories_compat_layer-neoforge-0.1.13+1.21.1.jar
 additional_rpg_jewelry-neoforge-2.4.0+1.21.1.jar
 advancement_portals-3.1.0-1.21.1.jar
 alltheleaks-1.1.16-1.21.1-neoforge.jar
-amendments-1.21-2.3.6-neoforge.jar
+amendments-1.21-2.3.7-neoforge.jar
 amwplushies-neoforge-1.21.1-5.0.3.jar
 appleskin-neoforge-mc1.21-3.0.9.jar
 archers-neoforge-3.1.3+1.21.1.jar
@@ -14,11 +14,11 @@ armory-neoforge-1.5.2+1.21.1.jar
 armor_model_api-neoforge-1.1.0+1.21.1.jar
 arsenal-neoforge-1.5.0+1.21.1.jar
 artifacts-neoforge-13.2.5.jar
-asymmetricbattles-neoforge-1.5.5-1.21.1.jar
+asymmetricbattles-neoforge-1.5.7-1.21.1.jar
 athena-neoforge-1.21.1-4.0.6.jar
 badmobs-neoforge-1.21.1-21.1.1.jar
 badpackets-neo-0.8.2.jar
-baguettelib-1.21.1-NeoForge-2.0.7.jar
+baguettelib-1.21.1-NeoForge-2.0.9.jar
 balm-neoforge-1.21.1-21.0.68.jar
 bards_rpg-neoforge-1.2.2-1.21.1.jar
 berserker_rpg-neoforge-3.2.1-1.21.1.jar
@@ -35,6 +35,7 @@ Chimes-v2.1.1-1.21.1-NeoForge.jar
 chipped-neoforge-1.21.1-4.0.2.jar
 chunksending-1.21-4.1.jar
 Chunky-NeoForge-1.4.23.jar
+civillis-neoforge-2.0.1-release+mc1.21.1.jar
 cloth-config-15.0.166-neoforge.jar
 Clumps-neoforge-1.21.1-19.0.0.1.jar
 CobbledLevels-neoforge-2.1.0.jar
@@ -47,7 +48,7 @@ cobblemonraiddens-neoforge-0.14.6-1.21.1.jar
 cobblemon_quests-reloaded-[1.21.1]-neoforge-2.0.2+1.8.jar
 cobblenav-neoforge-2.4.4.jar
 cobbleworkers-neoforge-2.0.7-1.8.3.jar
-collective-1.21.1-8.99.jar
+collective-1.21.1-9.3.jar
 combat_roll-neoforge-2.0.6+1.21.1.jar
 comforts-neoforge-9.0.5+1.21.1.jar
 common-networking-neoforge-1.0.21-1.21.1.jar
@@ -59,7 +60,7 @@ cosmeticcorpsecompat-1.21.1-NeoForge--1.0.0.jar
 CraftTweaker-neoforge-1.21.1-21.0.38.jar
 cristellib-neoforge-1.21.1-3.1.7.jar
 critical_strike-neoforge-1.0.4+1.21.1.jar
-cupboard-1.21.1-4.2.jar
+cupboard-1.21.1-4.4.jar
 curios-neoforge-9.6.1-1.21.1.jar
 Data_Anchor-neoforge-1.21.1-2.0.0.18.jar
 defaulted-1.3.8.release-1.21.1-neoforge.jar
@@ -76,7 +77,7 @@ enchantmentdisabler-neoforge-3.4.11-1.21.1.jar
 endermanoverhaul-neoforge-1.21.1-2.0.3.jar
 ends_delight-2.6.1+neoforge.1.21.1.jar
 enhancedmobcap-1.0.0.jar
-ethermist-1.0.0.jar
+ethermist-1.1.0.jar
 everycomp-1.21-2.11.64-neoforge.jar
 extendedbeaconrange-neoforge-1.21.1-2.0.0.jar
 ExtraLib-3.3.1-1.21.1-NeoForge.jar
@@ -88,12 +89,12 @@ FastFurnace-1.21.1-9.0.1.jar
 FastSuite-1.21.1-6.0.7.jar
 ferritecore-7.0.3-neoforge.jar
 feur_extension_jungle-1.21.1-neoforge.jar
-fightorflight-neoforge-0.11.4.jar
+fightorflight-neoforge-0.12.0.jar
 forcemaster_rpg-neoforge-3.2.1-1.21.1.jar
 fragmentum-5.6.0-1.21.1-neoforge.jar
 ftb-chunks-neoforge-2101.1.25.jar
 ftb-library-neoforge-2101.1.41.jar
-ftb-quests-neoforge-2101.1.41.jar
+ftb-quests-neoforge-2101.1.42.jar
 ftb-teams-neoforge-2101.1.12.jar
 ftb-ultimine-neoforge-2101.1.16.jar
 fzzy_config-0.7.7+fix1+1.21+neoforge.jar
@@ -104,7 +105,7 @@ getittogetherdrops-neoforge-1.21.5-1.4.jar
 GlitchCore-neoforge-1.21.1-2.1.0.2.jar
 handcrafted-neoforge-1.21.1-4.0.3.jar
 HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar
-hpslib-1.21.1-neoforge-1.6.1.jar
+hpslib-1.21.1-neoforge-1.8.0.jar
 IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar
 inventoryessentials-neoforge-1.21.1-21.1.20.jar
 Jade-1.21.1-NeoForge-15.10.6.jar
@@ -115,6 +116,7 @@ jei-1.21.1-neoforge-19.76.1.484.jar
 jewelry-neoforge-2.5.1+1.21.1.jar
 jrftl-1.21-neoforge-1.8.0.jar
 justenoughbreeding-neoforge-1.21.1-3.3.1.jar
+JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar
 kotlinforforge-5.13.0-all.jar
 leafmealone-1.1.0.jar
 LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar
@@ -127,13 +129,13 @@ lne_archers-neoforge-1.3.1-1.21.1.jar
 lne_paladins-neoforge-1.3.1-1.21.1.jar
 lne_rogues-neoforge-1.3.1-1.21.1.jar
 lne_wizards-neoforge-1.3.2-1.21.1.jar
-lootr-neoforge-1.21.1-1.11.38.127.jar
+lootr-neoforge-1.21.1-1.11.38.128.jar
 lootrmon-neoforge-1.21.1-0.0.0.3.jar
 Luminous-Monsters-V1.3.1-NeoForge-1.21.1.jar
 L_Ender's Cataclysm 1.21.1-3.33.jar
 MaxRepel-neoforge-1.3.1.jar
 mega_showdown-neoforge-1.4-1.8.4-1.21.1-release.jar
-mezz_config-1.21.1-neoforge-0.7.4-standalone.jar
+mezz_config-1.21.1-neoforge-0.7.5-standalone.jar
 midnightlib-neoforge-1.10.1-1.21.1.jar
 mirror_mirror-2.3.1-1.21.1-neoforge.jar
 modernfix-neoforge-5.28.0-mc1.21.1.jar
@@ -191,8 +193,8 @@ skill_tree-neoforge-1.6.1+1.21.1.jar
 smoothchunk-1.21-4.4.jar
 SomeMoreBlocks@neoforge-1.21-1.1.5-HF.jar
 sophisticatedbackpacks-1.21.1-3.26.27.2292.jar
-sophisticatedcore-1.21.1-1.5.49.2524.jar
-sophisticatedstorage-1.21.1-1.6.28.2278.jar
+sophisticatedcore-1.21.1-1.5.51.2541.jar
+sophisticatedstorage-1.21.1-1.6.30.2280.jar
 soulbound-neoforge-1.0.1+1.21.1.jar
 sounds-2.4.22+lts+1.21.1-neoforge.jar
 spawnnotification-neoforge-1.8.4-2.3.0.jar
@@ -202,10 +204,10 @@ Structory_26.2_v1.3.7.jar
 structure_layout_optimizer-neoforge-1.0.13.jar
 structure_pool_api-neoforge-1.2.1+1.21.1.jar
 SubtleEffects-neoforge-1.21.1-1.15.3.jar
-supplementaries-1.21.1-4.1.6-neoforge.jar
+supplementaries-1.21.1-4.1.7-neoforge.jar
 takesapillage-neoforge-1.0.13-mc1.21.1.jar
 TerraBlender-neoforge-1.21.1-4.1.0.8.jar
-timcore-neoforge-1.8.4-1.38.0.jar
+timcore-neoforge-1.8.4-1.38.1.jar
 TMTCF-NF-1.21.1-2.0.4.jar
 toms_storage-1.21-2.4.2.jar
 trade-cycling-neoforge-1.21.1-1.0.23.jar
