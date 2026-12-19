@@ -5,6 +5,14 @@
     "#minecraft:logs",
     "legendarymonuments:galar_particle_ore",
     "legendarymonuments:deepslate_galar_particle_ore",
-    "minecraft:mangrove_roots"
+    "minecraft:mangrove_roots",
+    "witcher_rpg:silver_ore",
+    "witcher_rpg:deepslate_silver_ore",
+    "witcher_rpg:meteorite_ore",
+    "witcher_rpg:deepslate_dark_iron_ore",
+    "witcher_rpg:dark_iron_ore",
+    "witcher_rpg:nether_dark_iron_ore",
+    "cobblemonraiddens:raidite_ore",
+    "cobblemonraiddens:deepslate_raidite_ore"
   ]
 }
