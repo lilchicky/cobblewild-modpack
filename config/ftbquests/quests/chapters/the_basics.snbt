@@ -524,12 +524,19 @@
 				weekly: 0b
 			}
 			icon: {
-				id: "minecraft:chest"
+				id: "civil:civil_detector"
 			}
 			id: "3FFF935584E18876"
+			rewards: [{
+				count: 32
+				id: "2A7964CEBD323CB2"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
 			tasks: [{
-				advancement: "minecraft:adventure/kill_a_mob"
-				criterion: ""
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -541,8 +548,9 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "20951856338D9606"
-				type: "advancement"
+				id: "14CAE0EBF1801DCD"
+				item: { count: 1, id: "civil:civil_detector" }
+				type: "item"
 			}]
 			x: 7.5d
 			y: 0.0d
