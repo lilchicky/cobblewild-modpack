@@ -215,7 +215,7 @@
 	quest.37AA1902C20E2911.quest_subtitle: "Oran and Razz, Bluk, Nanab, Wepear, or Pinap"
 	quest.37DE14791D9D7BBB.title: "Unlock All Archer Spells"
 	quest.39A76ED753A6D340.quest_desc: [
-		"[ \"Aprijuice can be used to &6increase or decrease&r the ride stats of your Pokemon. Aprijuice is influenced by different \", { \"text\": \"Seasonings\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3F7A0894A827A50F\" } }, \".\" ]"
+		"[\"Aprijuice can be used to increase or decrease the ride stats of your Pokemon. Aprijuice is influenced by different \", { \"text\": \"Seasonings\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3F7A0894A827A50F\" } }, \".\"]"
 		""
 		"&oA tip: &92 Starf berries&r &oand &91 Ganlon berry&r&r &oare great aprijuice seasonings!&r&r"
 	]
