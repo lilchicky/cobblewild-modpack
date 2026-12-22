@@ -3,13 +3,13 @@
     "minecraft:overworld: 5",
     "minecraft:the_nether: 40",
     "minecraft:the_end: 70",
-    "deeperdarker:otherside: 90"
+    "ethermist:ethermist: 90"
   ],
   "DimensionMaxLevel": [
     "minecraft:overworld: 40",
     "minecraft:the_nether: 60",
     "minecraft:the_end: 80",
-    "deeperdarker:otherside: 100"
+    "ethermist:ethermist: 100"
   ],
   "BiomeMinLevel": [],
   "BiomeMaxLevel": [],
