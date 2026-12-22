@@ -13,7 +13,7 @@
 	#Automatically add the corresponding data pack when creating a new world.
 	#Default Value: false
 	#Requires Restart: World
-	damage = false
+	damage = true
 	#Allows normally incompatible bow enchantments to be used together.
 	#Automatically add the corresponding data pack when creating a new world.
 	#Default Value: true
@@ -23,7 +23,7 @@
 	#Automatically add the corresponding data pack when creating a new world.
 	#Default Value: false
 	#Requires Restart: World
-	protection = false
+	protection = true
 
 [additional_enchants_data_packs]
 	#Allows ranged weapon enchantments to be applied across bows and crossbows.
