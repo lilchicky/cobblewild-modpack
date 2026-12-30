@@ -427,6 +427,7 @@
 	]
 	quest.6DECDF07339DB0C2.quest_subtitle: "Evasion!"
 	quest.6EBCEA8A5419557C.quest_subtitle: "The Greatest Sacrifice"
+	quest.6EBCEA8A5419557C.title: "Kill: 1x Legendary Pokemon"
 	quest.72BBDC69D8E949C5.quest_subtitle: "Beat a tier 5 raid"
 	quest.72BBDC69D8E949C5.title: "Raid Tier 5"
 	quest.72C06EB2746720B6.quest_subtitle: "Pomeg and Tamato, Kelpsy, Qualot, Hondew, or Grepa"
@@ -519,7 +520,7 @@
 	task.2C2A324CDCE5A1BE.title: "Unlock All Earth Spells"
 	task.2C6D1B46C0D16792.title: "Cast an Earth Spell"
 	task.3104E8324D077B1F.title: "Unlock All Forcemaster Spells"
-	task.35BA09F27A2D58EC.title: "Kill: 5x Legendary Pokemon"
+	task.35BA09F27A2D58EC.title: "Kill: 1x Legendary Pokemon"
 	task.369F26E0C0D5E171.title: "Find an Observatory"
 	task.36F176BC8A87ED1E.title: "Unlock All Air Spells"
 	task.39DCB48083E8F210.title: "Unlock All Bard Spells"
