@@ -482,24 +482,14 @@
 				weekly: 0b
 			}
 			id: "34D67691DD08E03D"
-			rewards: [
-				{
-					id: "08F2A17402258527"
-					item: {
-						count: 1
-						id: "rogues:diamond_dagger"
-					}
-					type: "item"
+			rewards: [{
+				id: "08F2A17402258527"
+				item: {
+					count: 1
+					id: "rogues:diamond_dagger"
 				}
-				{
-					id: "4FBD76E47898EFB6"
-					item: {
-						count: 1
-						id: "artifacts:scarf_of_invisibility"
-					}
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				advancement: "rpg_series:path_choose_rogue"
 				criterion: ""
@@ -888,14 +878,10 @@
 			id: "16CC68A291F001D4"
 			rewards: [
 				{
-					count: 4
 					id: "0E9A5D2A97257E20"
 					item: {
-						components: {
-							"ftbquests:missing_item": "loot_n_explore:dettlaffs_blood"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "artifacts:scarf_of_invisibility"
 					}
 					type: "item"
 				}
@@ -958,13 +944,11 @@
 					type: "item"
 				}
 				{
-					id: "34F1152C73BD6E55"
+					count: 4
+					id: "77F43786FEB61020"
 					item: {
-						components: {
-							"ftbquests:missing_item": "loot_n_explore:the_unshakable"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "minecraft:enchanted_golden_apple"
 					}
 					type: "item"
 				}
@@ -1406,30 +1390,20 @@
 				weekly: 0b
 			}
 			id: "13438DD6DE653760"
-			rewards: [
-				{
-					id: "276D8A00F7FEF052"
-					item: {
-						count: 1
-						id: "artifacts:steadfast_spikes"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7409D22C4F72442B"
-					item: {
-						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:strong_regeneration"
-							}
+			rewards: [{
+				count: 4
+				id: "7409D22C4F72442B"
+				item: {
+					components: {
+						"minecraft:potion_contents": {
+							potion: "minecraft:strong_regeneration"
 						}
-						count: 1
-						id: "minecraft:potion"
 					}
-					type: "item"
+					count: 1
+					id: "minecraft:potion"
 				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				advancement: "forcemaster_rpg:path_choose_forcemaster"
 				criterion: ""
@@ -1463,6 +1437,25 @@
 				weekly: 0b
 			}
 			id: "53A85BB6193CC0DC"
+			rewards: [
+				{
+					count: 4
+					id: "15B79D3B96AA15D9"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5BF1B858E6698DB3"
+					item: {
+						count: 1
+						id: "artifacts:steadfast_spikes"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				advancement: "forcemaster_rpg:spell_cast_forcemaster_book"
 				criterion: ""
