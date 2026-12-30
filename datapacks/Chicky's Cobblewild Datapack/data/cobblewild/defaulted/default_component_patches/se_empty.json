@@ -1,7 +1,6 @@
 {
   "elements": [
-    "#spech:has_non_spell_engine_spell",
-    "#ethermist:wands"
+    "#spech:has_non_spell_engine_spell"
   ],
   "patch": {
     "spell_engine:spell_container": {
